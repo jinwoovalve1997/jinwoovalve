@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" fill="none">
+  <rect width="400" height="240" fill="#ECECEC"/>
+  <circle cx="200" cy="115" r="55" stroke="#1F2937" stroke-width="8" fill="#D1D5DB"/>
+  <circle cx="200" cy="115" r="28" fill="#6B7280"/>
+  <circle cx="155" cy="90" r="6" fill="#8A5A5A"/>
+  <circle cx="245" cy="90" r="6" fill="#8A5A5A"/>
+  <circle cx="155" cy="140" r="6" fill="#8A5A5A"/>
+  <circle cx="245" cy="140" r="6" fill="#8A5A5A"/>
+  <path d="M120 115h40M240 115h40" stroke="#6B7280" stroke-width="10"/>
+  <text x="200" y="210" text-anchor="middle" fill="#6B7280" font-family="Arial,sans-serif" font-size="14" font-weight="bold">FLANGE</text>
+</svg>

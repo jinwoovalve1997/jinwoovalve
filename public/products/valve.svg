@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" fill="none">
+  <rect width="400" height="240" fill="#ECECEC"/>
+  <path d="M80 120h60v20H80v-20z" fill="#6B7280"/>
+  <rect x="140" y="95" width="120" height="50" rx="2" fill="#1F2937"/>
+  <rect x="155" y="108" width="90" height="24" fill="#374151"/>
+  <circle cx="205" cy="120" r="18" stroke="#8A5A5A" stroke-width="4" fill="#F8F8F8"/>
+  <path d="M260 120h60v-8h20v16h-20v-8z" fill="#6B7280"/>
+  <path d="M200 75v20M200 145v20" stroke="#8A5A5A" stroke-width="3"/>
+  <text x="200" y="210" text-anchor="middle" fill="#6B7280" font-family="Arial,sans-serif" font-size="14" font-weight="bold">VALVE</text>
+</svg>

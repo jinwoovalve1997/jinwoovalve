@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+:root {
+  --color-primary: #1f2937;
+  --color-secondary: #6b7280;
+  --color-accent: #8a5a5a;
+  --color-background: #f8f8f8;
+  --color-surface: #ffffff;
+  --color-border: #d1d5db;
+  --background: var(--color-background);
+  --foreground: var(--color-primary);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-noto-sans-kr);
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-primary);
+  font-family: var(--font-noto-sans-kr), "Malgun Gothic", sans-serif;
+}
+
+/* Subtle industrial grid + diagonal hatch */
+.industrial-bg {
+  background-color: var(--color-background);
+  background-image:
+    linear-gradient(
+      to right,
+      rgba(31, 41, 55, 0.04) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      to bottom,
+      rgba(31, 41, 55, 0.04) 1px,
+      transparent 1px
+    );
+  background-size: 24px 24px;
+}
+
+.industrial-bg-dark {
+  background-color: var(--color-primary);
+  background-image:
+    linear-gradient(
+      to right,
+      rgba(255, 255, 255, 0.06) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      to bottom,
+      rgba(255, 255, 255, 0.06) 1px,
+      transparent 1px
+    );
+  background-size: 32px 32px;
+}
+
+.section-label {
+  letter-spacing: 0.2em;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  color: var(--color-accent);
+  text-transform: uppercase;
+}

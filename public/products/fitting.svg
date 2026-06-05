@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" fill="none">
+  <rect width="400" height="240" fill="#ECECEC"/>
+  <path d="M60 120h100v16H60v-16z" fill="#6B7280"/>
+  <path d="M160 80v80h16V80h-16z" fill="#1F2937"/>
+  <path d="M176 120h100v16h-100v-16z" fill="#6B7280"/>
+  <circle cx="168" cy="120" r="28" stroke="#8A5A5A" stroke-width="3" fill="#F8F8F8"/>
+  <circle cx="168" cy="120" r="12" fill="#374151"/>
+  <path d="M290 120h50v-10h15v20h-15v-10z" fill="#6B7280"/>
+  <text x="200" y="210" text-anchor="middle" fill="#6B7280" font-family="Arial,sans-serif" font-size="14" font-weight="bold">FITTING</text>
+</svg>

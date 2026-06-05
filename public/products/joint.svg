@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" fill="none">
+  <rect width="400" height="240" fill="#ECECEC"/>
+  <path d="M70 120h50v14H70v-14z" fill="#6B7280"/>
+  <path d="M280 120h50v14h-50v-14z" fill="#6B7280"/>
+  <path d="M120 108c40-30 80-30 120 0s80 30 120 0" stroke="#1F2937" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <rect x="175" y="98" width="50" height="44" rx="4" stroke="#8A5A5A" stroke-width="3" fill="#F8F8F8"/>
+  <path d="M188 120h24" stroke="#8A5A5A" stroke-width="2"/>
+  <text x="200" y="210" text-anchor="middle" fill="#6B7280" font-family="Arial,sans-serif" font-size="14" font-weight="bold">JOINT</text>
+</svg>
